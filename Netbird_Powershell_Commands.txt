@@ -1,3 +1,7 @@
 For running the ps script, open powershell as admin from the path of the script and run :
 
+Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process -Force
+.\netbird-deploy.ps1
+
+
 powershell.exe -ExecutionPolicy Bypass -File .\netbird-deploy.ps1
